@@ -572,3 +572,45 @@ footer {
     transform: none;
   }
 }
+
+/* Hero layout with portrait */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+  align-items: center;
+  gap: clamp(30px, 5vw, 70px);
+}
+
+.hero-content {
+  min-width: 0;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  min-width: 0;
+}
+
+.hero-image img {
+  display: block;
+  width: min(100%, 400px);
+  height: auto;
+  object-fit: contain;
+}
+
+/* Responsive layout */
+@media (max-width: 720px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hero-image {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    width: min(80%, 340px);
+  }
+}
