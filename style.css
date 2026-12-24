@@ -421,6 +421,9 @@ h1 span {
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   color: var(--muted);
   text-decoration: none;
   transition: color 0.2s ease;
@@ -428,6 +431,16 @@ h1 span {
 
 .footer-links a:hover {
   color: var(--accent);
+}
+
+.footer-links .social-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.linkedin-icon {
+  font-weight: 700;
+  font-size: 15px;
 }
 
 .footer-bottom {
