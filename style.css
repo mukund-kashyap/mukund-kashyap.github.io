@@ -226,7 +226,7 @@ h1 span {
   padding: 25px;
   border: 1px solid var(--border);
   border-radius: 15px;
-  background: linear-gradient(145deg, rgba(21, 31, 54, .9), rgba(17, 26, 46, .78));
+  background: var(--surface);
 }
 
 .panel p {
